@@ -1,8 +1,8 @@
 replicaCount: 2
 
 image:
-  repository: axionacr1.azurecr.io/axionui
-  tag: "526"
+  repository: nimadevacr20260904.azurecr.io/axionui
+  tag: "30"
   pullPolicy: IfNotPresent
 
 service:
